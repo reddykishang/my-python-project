@@ -16,3 +16,7 @@ print("Hello", end=" ")
 print("World")
 print(check.startswith("Rama"))
 #help(check.strip)
+if(check.strip().startswith("Hello")):
+    print("yes, you are right")
+else:
+    print("no, you are wrong")
